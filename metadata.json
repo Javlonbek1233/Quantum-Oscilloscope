@@ -1,0 +1,6 @@
+{
+  "name": "MysticVision",
+  "description": "A mystical spiritual web experience featuring horoscope forecasts, tarot card spreads, procedurally synthesized cosmic soundscapes, a Zodiac encyclopedia, and an interactive AI Spiritual Oracle assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
